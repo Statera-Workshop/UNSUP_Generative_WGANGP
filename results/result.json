@@ -1,0 +1,17 @@
+{
+ "name": "unsb_wgan_gp",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "negative Frechet distance (in-job Crop36 classifier features; higher is better)",
+ "value": -9.6466,
+ "chance": -252.3656,
+ "first10_loss": -21.53534,
+ "last10_loss": -3.84307,
+ "gpu_h": 0.034,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 14:51",
+ "notes": "WGAN-GP (Gulrajani et al. 2017): DCGAN-style G / D (no BN in D), gradient penalty 10, 5 critic steps per generator step, Adam 1e-4 (0, 0.9). Metric: Frechet distance in the features of a small Crop36 classifier trained in the job (seed 777) between 2000 samples and test crops; reference: the untrained generator's samples; FD 9.65 vs untrained generator 252.37; logged loss = critic loss (Wasserstein estimate + GP); 4000 generator steps; seed 777"
+}
